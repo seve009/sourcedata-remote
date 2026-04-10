@@ -2,3 +2,4 @@ red is the first color
 Orange is the second color
 Yellow is the third color
 Grenne is the fourth color
+green 2 is the four color
